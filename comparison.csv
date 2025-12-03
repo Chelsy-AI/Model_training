@@ -1,5 +1,3 @@
-#choice 1
-
-Test Score: 0.9977
-CV Mean: 0.9884
-CV Std: 0.0072
+strategy,test_score,cv_mean,cv_std,fold1,fold2,fold3,fold4,fold5
+random_holdout,0.9974,0.9946,0.0063,0.9838,0.9995,1.0000,0.9909,0.9989
+stratified,0.9954,0.9957,0.0048,0.9861,0.9985,0.9969,0.9985,0.9985
